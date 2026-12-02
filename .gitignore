@@ -8,6 +8,7 @@ node_modules/
 .scratch/
 .aspire/
 .DS_Store
+.playwright-mcp/
 
 # Secrets and local settings
 .env
